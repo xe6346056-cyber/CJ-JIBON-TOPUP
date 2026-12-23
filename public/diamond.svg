@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="crystal" x1="20" y1="15" x2="95" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2FFF0"/>
+      <stop offset=".48" stop-color="#31D596"/>
+      <stop offset="1" stop-color="#079865"/>
+    </linearGradient>
+    <linearGradient id="facet" x1="35" y1="30" x2="73" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0FFF8"/>
+      <stop offset="1" stop-color="#68E7B1"/>
+    </linearGradient>
+    <filter id="glow" x="0" y="0" width="120" height="120" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <path d="M60 11 19 43l9 54 32 13 32-13 9-54-41-32Z" fill="#33D99D" fill-opacity=".26" filter="url(#glow)"/>
+  <path d="m60 13 38 29-8 51-30 14-30-14-8-51 38-29Z" fill="url(#crystal)" stroke="#D3FFEC" stroke-width="2"/>
+  <path d="m60 13 17 30-17 64-17-64 17-30Z" fill="url(#facet)" fill-opacity=".86"/>
+  <path d="m22 42 21 1 17 64-30-14-8-51Zm76 0-21 1-17 64 30-14 8-51Z" fill="#0BAA73" fill-opacity=".7"/>
+  <path d="m22 42 21 1 17-30 17 30 21-1M43 43h34" stroke="#E9FFF7" stroke-opacity=".86" stroke-width="2" stroke-linejoin="round"/>
+</svg>
